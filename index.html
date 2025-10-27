@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title></title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="font-sans bg-gray-50 text-gray-800">
+        <!-- Navbar -->
+        <header class="bg-white shadow-md fixed w-full top-0 left-0 z-10">
+            <div class="container mx-auto flex justify-between items-center py-4 px-6">
+                <h1 class="hidden md:flex space-x-6">MyBrand</h1>
+                <nav>
+                    <a href="#" class="hover:text-indigo-600">Home</a>
+                    <a href="#" class="hover:text-indigo-600">About</a>
+                    <a href="#" class="hover:text-indigo-600">Service</a>
+                    <a href="#" class="hover:text-indigo-600">Contact</a>
+                </nav>
+                <button class="md:hidden text-indigo-600 text-2xl">&#9776;</button>
+            </div>
+        </header>
+        <!-- Hero Section -->
+        <section class="flex flex-col md:flex-row items-center justify-between min-h-screen px-8 pt-24 bg-gradient-to-r from-indigo-500 to-purple-600 text-white">
+            <div class="max-w-xl">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Build Modern Websites Fast ⚡</h2>
+                <p class="mb-6 text-lg opacity-90">Create beautiful, responsive designs in minutes using Tailwind CSS — a utility-first framework for rapid UI development.</p>
+                <button class="bg-white text-indigo-600 font-semibold px-6 py-3 rounded-full hover:bg-gray-100 transition">Get Started</button>
+            </div>
+            <img src="./banner.png" alt="Hero" class="w-64 md:w-96 mt-10 md:mt-0 drop-shadow-lg">
+        </section>
+        <!-- Service Section -->
+        <section class="py-16 px-6 bg-gray-100 text-center">
+            <h3 class="text-3xl font-bold text-indigo-600 mb-10">Our Services</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition">
+                    <h4 class="font-semibold text-xl mb-4">Web Design</h4>
+                    <p>Modern, responsive, and elegant UI designs for every device.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition">
+                    <h4 class="font-semibold text-xl mb-4">Development</h4>
+                    <p>High-performance, scalable websites built with the latest tools.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-8 hover:shadow-xl transition">
+                    <h4 class="font-semibold text-xl mb-4">SEO Optimization</h4>
+                    <p>Rank higher and reach your audience with smart SEO strategies.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer class="bg-indigo-600 text-white text-center py-6 mt-10">
+            <p>© 2025 MyBrand. All Rights Reserved.</p>
+        </footer>
+    </body>
+</html>
